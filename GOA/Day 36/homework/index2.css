@@ -1,0 +1,26 @@
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+th, td {
+  text-align: left;
+}
+thead tr th:nth-child(1) { background-color:green; }
+thead tr th:nth-child(2) { background-color:green; }
+thead tr th:nth-child(3) { background-color:green; }
+
+tbody tr:nth-child(even) {
+  background-color: #e0e0e0; 
+}
+
+tbody tr:nth-child(odd) {
+  background-color: #f2f2f2; 
+}
+
+
+tbody tr {
+  border-bottom: 1px solid #dcdcdc;
+}
+

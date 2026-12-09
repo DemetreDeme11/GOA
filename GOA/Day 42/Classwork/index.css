@@ -1,0 +1,37 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+
+}
+
+.parent {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 50px;
+
+    background-color: blue;
+    padding: 24px;
+    border-radius: 14px;
+    width: 600px;
+}
+
+.child1 {
+    background-color:  yellow;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 20px 35px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    font-style: italic;
+}

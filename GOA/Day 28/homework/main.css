@@ -1,0 +1,20 @@
+h1{
+    color: olive;
+    background-color: aqua;
+    font-size: medium;
+    border-radius:10px;
+    width: 200px;
+}
+p{
+    color: chartreuse;
+    background-color: crimson;
+    font-size: medium;
+    border-radius:20px ;
+    width: 200px;
+    
+}
+body{background-color: goldenrod;}
+img{
+    width: 500px;
+    border-radius: 40px;
+}

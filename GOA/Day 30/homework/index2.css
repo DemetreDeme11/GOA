@@ -1,0 +1,21 @@
+.hi1{
+    color: royalblue;
+    background-color: aqua;
+    text-align: center;
+    size: 200px;
+}
+#helloworld{
+    color: blueviolet;
+    background-color: darkorange;
+    text-align: center;
+    size: 200px;
+}
+button{
+    color: green;
+    background-color: magenta;
+    text-align: center;
+    size: 300px;
+}
+body{
+    background-color: chartreuse;
+}

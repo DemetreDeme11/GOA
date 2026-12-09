@@ -1,0 +1,32 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.parent {
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 20px;
+}
+
+.class {
+    width: 150px;
+    height: 150px;
+    background-color: #3498db;
+    border: 2px solid blue
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

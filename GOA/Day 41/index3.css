@@ -1,0 +1,37 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #82c8eb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.parent {
+
+  padding: 40px 35px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 35px;
+}
+
+.child1,
+.child2,
+.child3,
+.child4,
+.child5 {
+  width: 180px;
+  height: 110px;
+  background-color: blue;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 35px;
+}

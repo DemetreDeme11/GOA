@@ -1,0 +1,8 @@
+h1{
+    color: aqua;
+    text-shadow: 10px;
+    
+}
+body{
+    background-color:hsl(hue, saturation, lightness)
+}

@@ -1,0 +1,13 @@
+h1{
+    color: crimson;
+    border-radius: 40px;
+    text-align: center;
+}
+h4{
+    color: rgb(0, 255, 4);
+    border-radius: 40px;
+    text-align: center;
+}
+body{
+    background-color: rgb(0, 119, 255);
+}

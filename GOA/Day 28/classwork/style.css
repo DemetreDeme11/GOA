@@ -1,0 +1,35 @@
+h1{
+    color: greenyellow;
+    background-color: brown;
+    font-size: medium;
+    border: 40px;
+    width: 200px;
+    text-align: center;
+}
+p{
+    color: rgb(255, 47, 47);
+    background-color: rgb(42, 134, 165);
+    font-size: medium;
+    border-radius: 60px;
+    width:500px;
+    text-align: center;
+}
+h2{
+     color: rgb(255, 47, 227);
+    background-color: rgb(2, 2, 20);
+    font-size: medium;
+    border: 40px;
+    width: 200px;
+    text-align: center;
+}
+button{
+    border-radius: 120px;
+    width: 40px;
+}
+img{
+    border-radius: 60px;
+    
+}
+body{
+    background-color: cadetblue;
+}

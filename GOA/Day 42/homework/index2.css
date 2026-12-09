@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    padding: 13px;
+    background-color: aqua;
+}
+.parent {
+    background-color: orange;
+    border: 2px solid blue;
+    padding: 10px;
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    height: 200px;
+}
+.item {
+    flex: 1;
+    background-color: #ff6347;
+    border: 1px solid #6b8e23;
+    color: #000000;
+    font-size: 20px;
+    line-height: 1.25;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px 4px;
+}

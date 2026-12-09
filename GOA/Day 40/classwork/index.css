@@ -1,0 +1,19 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+#parent {
+    display: flex;
+    width: 90px;
+    margin: 20px;
+    padding: 40px;
+    background-color: blue;
+    color: aliceblue;
+}
+#child1, #child2, #child3 {
+    width: 90px;
+    margin: 20px;
+    padding: 40px;
+    background-color: blue;
+    color: aliceblue;
+}

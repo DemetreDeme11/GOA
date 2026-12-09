@@ -1,0 +1,16 @@
+
+h1{
+    color:midnightblue;
+    background-color: brown;
+    font-size: 55px;
+    border-radius: 10px;
+    width: 200px;
+}
+p{
+    color: khaki;
+    background-color:forestgreen ;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border-radius: 10px;
+    width:101px
+}
+body{background-color: aqua;}

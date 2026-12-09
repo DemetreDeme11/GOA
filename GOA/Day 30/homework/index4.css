@@ -1,0 +1,11 @@
+button{
+    color: chocolate;
+    background-color: darkmagenta;
+    text-align: center;
+    border-radius: 100px;
+    width: 100px;
+    size: 200px;
+}
+#Submit{
+    color: greenyellow;
+}

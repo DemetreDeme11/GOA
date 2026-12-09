@@ -1,0 +1,15 @@
+table{
+    width: 200px;
+    border-collapse: separate;
+}
+thead tr th:nth-child(1) { background-color:greenyellow; }
+thead tr th:nth-child(2) { background-color:red; }
+thead tr th:nth-child(3) { background-color:brown; }
+
+tbody  td:nth-child(1) {background-color: brown;}
+tbody  td:nth-child(2) {background-color: silver;}
+tbody  td:nth-child(3) {background-color: silver;}
+
+tbody  td:nth-child(1) {background-color: skyblue;}
+tbody  td:nth-child(2) {background-color:purple;}
+tbody  td:nth-child(3) {background-color: yellow;}

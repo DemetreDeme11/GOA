@@ -1,0 +1,13 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: blue;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhk6tvXyptMt0l2618opcGzJRoPhTFpkbItdBd2fSRng&s=10);
+    background-repeat: repeat-y;
+    width: 500px;
+    height: 500px;
+    background-repeat: no-repeat;
+}

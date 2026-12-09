@@ -1,0 +1,16 @@
+h1{
+    a:hover {
+  color: red;
+  text-decoration: underline;
+    }
+}
+h2{
+    a:focus{
+        color: aqua;
+    }
+}
+h3{
+    a:active{
+        color: blue;
+    }
+}
